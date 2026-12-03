@@ -1,0 +1,4 @@
+@'
+frames/*.png
+.claude/
+'@ | Out-File -FilePath .gitignore -Encoding utf8
